@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Student Description</h2>
+
+<textarea id="description"
+oninput="countCharacters()"></textarea>
+
+<p id="result">Total Characters: 0</p>
+
+<script>
+function countCharacters() {
+
+    let text = document.getElementById("description").value;
+
+    let total = text.length;
+
+    document.getElementById("result").innerHTML =
+        "Total Characters: " + total;
+}
+</script>
+
+</body>
+</html>

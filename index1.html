@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Select Programme</h2>
+
+<select id="programme" onchange="showProgramme()">
+    <option value="">Select Programme</option>
+    <option value="FIA">Foundation in Arts</option>
+    <option value="FIC">Foundation in Computing</option>
+</select>
+
+<p id="result"></p>
+
+<script>
+function showProgramme() {
+
+    let programme = document.getElementById("programme").value;
+
+    if (programme == "FIA") {
+        document.getElementById("result").innerHTML =
+            "Foundation in Arts (FIA) - Arts programme.";
+    } else if (programme == "FIC") {
+        document.getElementById("result").innerHTML =
+            "Foundation in Computing (FIC) - Computing programme.";
+    } else {
+        document.getElementById("result").innerHTML = "";
+    }
+}
+</script>
+
+</body>
+</html>
